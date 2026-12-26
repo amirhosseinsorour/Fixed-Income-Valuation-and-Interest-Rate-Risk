@@ -2,7 +2,7 @@
 
 **Amir Sorour** · Mathematical Finance (AMOD 5520H) · Trent University
 
-[Open the notebook](./fixed_income_valuation.ipynb)
+[Open the notebook](./fixed_income_valuation.ipynb) · [Case study questions](./case_study_questions.pdf) · [Original report](./case_study_report.pdf)
 
 I used Python to check the calculations in two case studies from my Mathematical Finance course. Both look at how the cost of borrowing affects the profit on a trade.
 
