@@ -1,6 +1,6 @@
 # Fixed Income Valuation & Interest Rate Risk
 
-**Amir Sorour** · Mathematical Finance (AMOD 5520H) · Trent University
+Mathematical Finance (AMOD 5520H) · Trent University
 
 [Open the notebook](./fixed_income_valuation.ipynb) · [Case study questions](./case_study_questions.pdf) · [Original report](./case_study_report.pdf)
 
